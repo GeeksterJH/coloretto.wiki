@@ -9,6 +9,7 @@ To add new features to the project we will be using `git branches`. A branch all
 5. Next up, you need to select your branch, give your pull request a description and click `New pull request`
 6. Once you've made the pull request I will be able to see it and comment on it if it needs any more changes.
 7. Once the feature is ready it can be merged into the `master` branch
+8. Once the pull request is merged into the `master` branch, you will have to switch back to the master branch using `git checkout master` and then run `git pull origin master` to bring everything up to date. From here, you can create a new branch to implement another feature.
 
 # Making A Git Commit
 
